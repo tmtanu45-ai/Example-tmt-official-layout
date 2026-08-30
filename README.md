@@ -63,3 +63,4 @@ For production:
 ## Team discovery search
 The Teams page now supports searching teams by team name, tag, captain, in-game name, Game UID, and mode. The global header search also returns team results.
 # Example-tmt-official-layout
+# Example-tmt-official-layout
